@@ -1,0 +1,267 @@
+
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F8F5EC;
+    color: #183D2B;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #123524;
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #F8F5EC;
+    font-size: 28px;
+}
+
+.logo span {
+    color: #E5A832;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #E5A832;
+}
+
+/* Home Section */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    gap: 40px;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin: 15px 0;
+}
+
+.hero-content h1 {
+    font-size: 46px;
+    color: #123524;
+    line-height: 1.2;
+}
+
+.hero-content h2 {
+    color: #C58B20;
+    margin-top: 12px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 28px;
+    background-color: #123524;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #E5A832;
+    color: #123524;
+}
+
+/* Profile Image */
+.hero-image img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 7px solid #E5A832;
+}
+
+/* General Sections */
+.section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+    color: #123524;
+}
+
+.section > p {
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 15px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    color: #123524;
+    margin-bottom: 10px;
+}
+.education-item {
+    margin-bottom: 25px;
+}
+ .education-item:last-child {
+    margin-bottom: 0;
+}
+ .education-item h3 {
+  margin: 0 0 8px;
+}
+.education-item p {
+    margin: 0;
+}
+
+
+/* Skills */
+.skills-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.skills-list span {
+    background-color: #123524;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+}
+
+/* Courses */
+
+#courses {
+    background-color: #f7f4eb;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#courses h2 {
+    font-size: 32px;
+    color: #123b2b;
+    margin-bottom: 25px;
+}
+
+.courses-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.course {
+    background-color: #123524;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+
+/* Projects */
+.project-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.project-container .card {
+    width: 280px;
+}
+
+/* Contact */
+#contact {
+    background-color: #EDE7D8;
+}
+
+/* Footer */
+footer {
+    background-color: #123524;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-image img {
+        width: 220px;
+        height: 220px;
+    }
+
+    .project-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-container .card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
